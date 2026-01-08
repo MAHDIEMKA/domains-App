@@ -1,0 +1,11 @@
+.domain-drawer .ant-drawer-header {
+  background: #f0f5ff;
+}
+
+.domain-drawer .ant-drawer-title {
+  font-weight: 600;
+}
+
+.domain-drawer .ant-btn-primary {
+  margin-top: 16px;
+}

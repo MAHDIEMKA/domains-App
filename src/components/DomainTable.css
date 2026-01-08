@@ -1,0 +1,13 @@
+.domain-table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.domain-table .ant-table-thead > tr > th {
+  background-color: #fafafa;
+  font-weight: 600;
+}
+
+.domain-table-actions button {
+  min-width: 70px;
+}
